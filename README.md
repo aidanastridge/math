@@ -17,9 +17,9 @@ Recently, I had to deal with drug resistant epilepsy over the last two years tha
 | Languages |
 | --- |
 | Python |
-| TypeScript |
-| R |
-| Julia |
+| Javascript |
+|R|
+|Julia|
 
 
 | Domain | Textbook | Subject |
