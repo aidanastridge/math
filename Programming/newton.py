@@ -52,3 +52,23 @@ def improve_two(guess,x):
 
 print(cube_rt(27))
 
+def cube_root(x):
+    def cube(x):
+        return x*x*x
+
+    def good_enough(guess, x):
+        return abs(cube(guess)-x) < 0.001
+
+    def improve(guess,x):
+        return ((x / (guess*guess)) + (2 * guess))/ 3
+
+    def cube_iter(guess, x):
+        if good_enough(guess, x):
+            return guess
+        return cube_iter(improve(guess, x),x)
+
+    if x < 0:
+        raise ValueError('Error') 
+    return cube_iter(1,x)
+
+print(cube_root(27))
