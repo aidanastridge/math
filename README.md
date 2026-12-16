@@ -26,7 +26,6 @@ Recently, I had to deal with drug resistant epilepsy over the last two years tha
 | --- | --- | --- |
 | Calculus | *Calculus: Early Transcendentals* | Math |
 | Linear Algebra | *Introduction to Linear Algebra* | Math |
-| Proofs | *How to Prove It: A Structured Approach* | Math |
 | Computer Architecture | *Computer Systems: A Programmer's Perspective* | Computer Science |
 | Algorithms and Data Structures | *The Algorithm Design Manual* | Computer Science |
 | Operating Systems | *Operating Systems: Three Easy Pieces* | Computer Science |
