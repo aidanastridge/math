@@ -14,13 +14,6 @@
 
 Recently, I had to deal with drug resistant epilepsy over the last two years that was rough. Luckily, I do have a Bachelors of Commerce with a focus on Management Science: Probability, Statistics, Time Series Analysis, Optimization, SAS etc.
 
-| Languages |
-| --- |
-| Python |
-| Javascript |
-|R|
-|Julia|
-
 
 | Domain | Textbook | Subject |
 | --- | --- | --- |
