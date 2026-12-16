@@ -1,4 +1,4 @@
-# Mathematics, Machine Learning, and AI 
+# Mathematics and Machine Learning
 
 #### **Aidan** **Astridge**
 
