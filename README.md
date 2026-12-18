@@ -1,4 +1,4 @@
-# Mathematics, Machine Learning, and AI 
+# Machine Learning
 
 #### **Aidan** **Astridge**
 
@@ -14,19 +14,11 @@
 
 Recently, I had to deal with drug resistant epilepsy over the last two years that was rough. Luckily, I do have a Bachelors of Commerce with a focus on Management Science: Probability, Statistics, Time Series Analysis, Optimization, SAS etc.
 
-| Languages |
-| --- |
-| Python |
-| Javascript |
-|R|
-|Julia|
-
 
 | Domain | Textbook | Subject |
 | --- | --- | --- |
 | Calculus | *Calculus: Early Transcendentals* | Math |
 | Linear Algebra | *Introduction to Linear Algebra* | Math |
-| Proofs | *How to Prove It: A Structured Approach* | Math |
 | Computer Architecture | *Computer Systems: A Programmer's Perspective* | Computer Science |
 | Algorithms and Data Structures | *The Algorithm Design Manual* | Computer Science |
 | Operating Systems | *Operating Systems: Three Easy Pieces* | Computer Science |
@@ -40,5 +32,3 @@ Recently, I had to deal with drug resistant epilepsy over the last two years tha
 
 Based significantly off of Susan Rigetti’s ["So You Want to Study Mathematics..." ](https://www.susanrigetti.com/math)
 Oz Nova’s and Myles Byrne ["Teach Yourself Computer Science"](https://teachyourselfcs.com)
-Ian Wienand’s ["Computer Science from the Bottom Up"](https://www.bottomupcs.com)
-
